@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kian & Zara are getting married on the Amalfi Coast. Join us in Ravello, 11–13 June 2027."
+    />
+    <meta name="theme-color" content="#f7f1e5" />
+    <meta property="og:title" content="Kian & Zara — A weekend on the Amalfi Coast" />
+    <meta
+      property="og:description"
+      content="A wedding, a weekend, and a very long lunch. Ravello, 11–13 June 2027."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero-positano.jpg" />
+    <title>Kian &amp; Zara — Limone</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        if (localStorage.getItem("kz-theme") === "dusk") {
+          document.documentElement.dataset.theme = "dusk";
+        }
+      } catch (error) {
+        // No saved theme, no problem.
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
